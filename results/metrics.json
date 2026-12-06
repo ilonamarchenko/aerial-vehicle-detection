@@ -1,0 +1,511 @@
+{
+ "weights": "weights/yolo11-p34.pt",
+ "sizes": [
+  2560
+ ],
+ "conf": 0.431,
+ "hfov_deg": 73.0,
+ "map50_both_bands": 0.3113702056887409,
+ "bands": {
+  "0-200 m": {
+   "vehicles": 1530,
+   "TP": 659,
+   "FN": 871,
+   "FP": 286,
+   "frames": 344,
+   "detection_rate": 0.43071895424836604,
+   "precision": 0.6973544973544974,
+   "false_alarms_per_min": 49.883720930232556,
+   "ap50": 0.44839857546251516,
+   "tracks": 108,
+   "tracks_never_detected": 74,
+   "first_detection_mean_s": 0.9941176470588234,
+   "first_detection_median_s": 0.40000000000000036,
+   "first_detection_max_s": 3.8
+  },
+  "200-400 m": {
+   "vehicles": 417,
+   "TP": 5,
+   "FN": 412,
+   "FP": 61,
+   "frames": 344,
+   "detection_rate": 0.011990407673860911,
+   "precision": 0.07575757575757576,
+   "false_alarms_per_min": 10.63953488372093,
+   "ap50": 0.016404550535267966,
+   "tracks": 92,
+   "tracks_never_detected": 90,
+   "first_detection_mean_s": 2.0,
+   "first_detection_median_s": 2.0,
+   "first_detection_max_s": 3.5999999999999996
+  },
+  "beyond 400 m": {
+   "vehicles": 12,
+   "TP": 0,
+   "FN": 12,
+   "FP": 227,
+   "frames": 344,
+   "detection_rate": 0.0,
+   "precision": 0.0,
+   "false_alarms_per_min": 39.593023255813954,
+   "ap50": 1.678753693258125e-05,
+   "tracks": 3,
+   "tracks_never_detected": 3,
+   "first_detection_mean_s": null,
+   "first_detection_median_s": null,
+   "first_detection_max_s": null
+  }
+ },
+ "clips": {
+  "eval": {
+   "what": "eval clip, Pexels 32179597: every 3rd frame (10 per second), whole frame",
+   "frames": 306,
+   "ms_per_frame": 246.3,
+   "ap50": 0.6060255400453233,
+   "bands": {
+    "0-200 m": {
+     "vehicles": 795,
+     "TP": 592,
+     "FN": 203,
+     "FP": 286,
+     "frames": 306,
+     "detection_rate": 0.7446540880503144,
+     "precision": 0.6742596810933941,
+     "false_alarms_per_min": 56.07843137254902,
+     "ap50": 0.6518563982807172,
+     "tracks": 11,
+     "tracks_never_detected": 1,
+     "first_detection_mean_s": 0.5400000000000001,
+     "first_detection_median_s": 0.0,
+     "first_detection_max_s": 3.8
+    },
+    "200-400 m": {
+     "vehicles": 0,
+     "TP": 0,
+     "FN": 0,
+     "FP": 57,
+     "frames": 306,
+     "detection_rate": null,
+     "precision": 0.0,
+     "false_alarms_per_min": 11.176470588235293,
+     "ap50": 0.0,
+     "tracks": 0,
+     "tracks_never_detected": 0,
+     "first_detection_mean_s": null,
+     "first_detection_median_s": null,
+     "first_detection_max_s": null
+    },
+    "beyond 400 m": {
+     "vehicles": 0,
+     "TP": 0,
+     "FN": 0,
+     "FP": 227,
+     "frames": 306,
+     "detection_rate": null,
+     "precision": 0.0,
+     "false_alarms_per_min": 44.509803921568626,
+     "ap50": 0.0,
+     "tracks": 0,
+     "tracks_never_detected": 0,
+     "first_detection_mean_s": null,
+     "first_detection_median_s": null,
+     "first_detection_max_s": null
+    }
+   }
+  },
+  "eval_far_roi": {
+   "what": "extra clip for 200-400 m, Pexels 5356780: every 10th frame (2.5 per second) of the first 15 s, centre 1920x1080 window of the 4096x2160 frame",
+   "frames": 38,
+   "ms_per_frame": 69.9,
+   "ap50": 0.2654836690797255,
+   "bands": {
+    "0-200 m": {
+     "vehicles": 735,
+     "TP": 67,
+     "FN": 668,
+     "FP": 0,
+     "frames": 38,
+     "detection_rate": 0.09115646258503401,
+     "precision": 1.0,
+     "false_alarms_per_min": 0.0,
+     "ap50": 0.34591760721180714,
+     "tracks": 97,
+     "tracks_never_detected": 73,
+     "first_detection_mean_s": 1.1833333333333333,
+     "first_detection_median_s": 0.8,
+     "first_detection_max_s": 3.2
+    },
+    "200-400 m": {
+     "vehicles": 417,
+     "TP": 5,
+     "FN": 412,
+     "FP": 4,
+     "frames": 38,
+     "detection_rate": 0.011990407673860911,
+     "precision": 0.5555555555555556,
+     "false_alarms_per_min": 6.315789473684211,
+     "ap50": 0.12941171288854292,
+     "tracks": 92,
+     "tracks_never_detected": 90,
+     "first_detection_mean_s": 2.0,
+     "first_detection_median_s": 2.0,
+     "first_detection_max_s": 3.5999999999999996
+    },
+    "beyond 400 m": {
+     "vehicles": 12,
+     "TP": 0,
+     "FN": 12,
+     "FP": 0,
+     "frames": 38,
+     "detection_rate": 0.0,
+     "precision": null,
+     "false_alarms_per_min": 0.0,
+     "ap50": 0.006944444444444444,
+     "tracks": 3,
+     "tracks_never_detected": 3,
+     "first_detection_mean_s": null,
+     "first_detection_median_s": null,
+     "first_detection_max_s": null
+    }
+   }
+  }
+ },
+ "other_fov": [
+  {
+   "hfov_deg": 66.0,
+   "map50_both_bands": 0.3113702056887409,
+   "bands": {
+    "0-200 m": {
+     "vehicles": 1208,
+     "TP": 640,
+     "FN": 568,
+     "FP": 277,
+     "frames": 344,
+     "detection_rate": 0.5298013245033113,
+     "precision": 0.697928026172301,
+     "false_alarms_per_min": 48.31395348837209,
+     "ap50": 0.5167139540483687,
+     "tracks": 55,
+     "tracks_never_detected": 30,
+     "first_detection_mean_s": 0.872,
+     "first_detection_median_s": 0.0,
+     "first_detection_max_s": 3.8
+    },
+    "200-400 m": {
+     "vehicles": 726,
+     "TP": 24,
+     "FN": 702,
+     "FP": 60,
+     "frames": 344,
+     "detection_rate": 0.03305785123966942,
+     "precision": 0.2857142857142857,
+     "false_alarms_per_min": 10.465116279069768,
+     "ap50": 0.057693249413436246,
+     "tracks": 140,
+     "tracks_never_detected": 129,
+     "first_detection_mean_s": 1.4545454545454544,
+     "first_detection_median_s": 1.5999999999999996,
+     "first_detection_max_s": 3.5999999999999996
+    },
+    "beyond 400 m": {
+     "vehicles": 25,
+     "TP": 0,
+     "FN": 25,
+     "FP": 237,
+     "frames": 344,
+     "detection_rate": 0.0,
+     "precision": 0.0,
+     "false_alarms_per_min": 41.33720930232558,
+     "ap50": 3.078699249567058e-05,
+     "tracks": 8,
+     "tracks_never_detected": 8,
+     "first_detection_mean_s": null,
+     "first_detection_median_s": null,
+     "first_detection_max_s": null
+    }
+   },
+   "clips": {
+    "eval": {
+     "what": "eval clip, Pexels 32179597: every 3rd frame (10 per second), whole frame",
+     "frames": 306,
+     "ms_per_frame": 246.3,
+     "ap50": 0.6060255400453233,
+     "bands": {
+      "0-200 m": {
+       "vehicles": 795,
+       "TP": 592,
+       "FN": 203,
+       "FP": 277,
+       "frames": 306,
+       "detection_rate": 0.7446540880503144,
+       "precision": 0.6812428078250863,
+       "false_alarms_per_min": 54.31372549019608,
+       "ap50": 0.6572381298735666,
+       "tracks": 11,
+       "tracks_never_detected": 1,
+       "first_detection_mean_s": 0.5400000000000001,
+       "first_detection_median_s": 0.0,
+       "first_detection_max_s": 3.8
+      },
+      "200-400 m": {
+       "vehicles": 0,
+       "TP": 0,
+       "FN": 0,
+       "FP": 60,
+       "frames": 306,
+       "detection_rate": null,
+       "precision": 0.0,
+       "false_alarms_per_min": 11.764705882352942,
+       "ap50": 0.0,
+       "tracks": 0,
+       "tracks_never_detected": 0,
+       "first_detection_mean_s": null,
+       "first_detection_median_s": null,
+       "first_detection_max_s": null
+      },
+      "beyond 400 m": {
+       "vehicles": 0,
+       "TP": 0,
+       "FN": 0,
+       "FP": 233,
+       "frames": 306,
+       "detection_rate": null,
+       "precision": 0.0,
+       "false_alarms_per_min": 45.68627450980392,
+       "ap50": 0.0,
+       "tracks": 0,
+       "tracks_never_detected": 0,
+       "first_detection_mean_s": null,
+       "first_detection_median_s": null,
+       "first_detection_max_s": null
+      }
+     }
+    },
+    "eval_far_roi": {
+     "what": "extra clip for 200-400 m, Pexels 5356780: every 10th frame (2.5 per second) of the first 15 s, centre 1920x1080 window of the 4096x2160 frame",
+     "frames": 38,
+     "ms_per_frame": 69.9,
+     "ap50": 0.2654836690797255,
+     "bands": {
+      "0-200 m": {
+       "vehicles": 413,
+       "TP": 48,
+       "FN": 365,
+       "FP": 0,
+       "frames": 38,
+       "detection_rate": 0.1162227602905569,
+       "precision": 1.0,
+       "false_alarms_per_min": 0.0,
+       "ap50": 0.3486380299495976,
+       "tracks": 44,
+       "tracks_never_detected": 29,
+       "first_detection_mean_s": 1.0933333333333337,
+       "first_detection_median_s": 0.40000000000000036,
+       "first_detection_max_s": 3.2
+      },
+      "200-400 m": {
+       "vehicles": 726,
+       "TP": 24,
+       "FN": 702,
+       "FP": 0,
+       "frames": 38,
+       "detection_rate": 0.03305785123966942,
+       "precision": 1.0,
+       "false_alarms_per_min": 0.0,
+       "ap50": 0.24641623076970176,
+       "tracks": 140,
+       "tracks_never_detected": 129,
+       "first_detection_mean_s": 1.4545454545454544,
+       "first_detection_median_s": 1.5999999999999996,
+       "first_detection_max_s": 3.5999999999999996
+      },
+      "beyond 400 m": {
+       "vehicles": 25,
+       "TP": 0,
+       "FN": 25,
+       "FP": 4,
+       "frames": 38,
+       "detection_rate": 0.0,
+       "precision": 0.0,
+       "false_alarms_per_min": 6.315789473684211,
+       "ap50": 0.005925925925925926,
+       "tracks": 8,
+       "tracks_never_detected": 8,
+       "first_detection_mean_s": null,
+       "first_detection_median_s": null,
+       "first_detection_max_s": null
+      }
+     }
+    }
+   }
+  },
+  {
+   "hfov_deg": 78.0,
+   "map50_both_bands": 0.3113702056887409,
+   "bands": {
+    "0-200 m": {
+     "vehicles": 1725,
+     "TP": 664,
+     "FN": 1061,
+     "FP": 288,
+     "frames": 344,
+     "detection_rate": 0.3849275362318841,
+     "precision": 0.6974789915966386,
+     "false_alarms_per_min": 50.23255813953488,
+     "ap50": 0.41137261446242124,
+     "tracks": 142,
+     "tracks_never_detected": 106,
+     "first_detection_mean_s": 1.05,
+     "first_detection_median_s": 0.40000000000000036,
+     "first_detection_max_s": 3.8
+    },
+    "200-400 m": {
+     "vehicles": 229,
+     "TP": 0,
+     "FN": 229,
+     "FP": 63,
+     "frames": 344,
+     "detection_rate": 0.0,
+     "precision": 0.0,
+     "false_alarms_per_min": 10.988372093023257,
+     "ap50": 0.004971050152478769,
+     "tracks": 61,
+     "tracks_never_detected": 61,
+     "first_detection_mean_s": null,
+     "first_detection_median_s": null,
+     "first_detection_max_s": null
+    },
+    "beyond 400 m": {
+     "vehicles": 5,
+     "TP": 0,
+     "FN": 5,
+     "FP": 223,
+     "frames": 344,
+     "detection_rate": 0.0,
+     "precision": 0.0,
+     "false_alarms_per_min": 38.895348837209305,
+     "ap50": 0.0,
+     "tracks": 0,
+     "tracks_never_detected": 0,
+     "first_detection_mean_s": null,
+     "first_detection_median_s": null,
+     "first_detection_max_s": null
+    }
+   },
+   "clips": {
+    "eval": {
+     "what": "eval clip, Pexels 32179597: every 3rd frame (10 per second), whole frame",
+     "frames": 306,
+     "ms_per_frame": 246.3,
+     "ap50": 0.6060255400453233,
+     "bands": {
+      "0-200 m": {
+       "vehicles": 795,
+       "TP": 592,
+       "FN": 203,
+       "FP": 288,
+       "frames": 306,
+       "detection_rate": 0.7446540880503144,
+       "precision": 0.6727272727272727,
+       "false_alarms_per_min": 56.470588235294116,
+       "ap50": 0.6497200582323529,
+       "tracks": 11,
+       "tracks_never_detected": 1,
+       "first_detection_mean_s": 0.5400000000000001,
+       "first_detection_median_s": 0.0,
+       "first_detection_max_s": 3.8
+      },
+      "200-400 m": {
+       "vehicles": 0,
+       "TP": 0,
+       "FN": 0,
+       "FP": 59,
+       "frames": 306,
+       "detection_rate": null,
+       "precision": 0.0,
+       "false_alarms_per_min": 11.568627450980392,
+       "ap50": 0.0,
+       "tracks": 0,
+       "tracks_never_detected": 0,
+       "first_detection_mean_s": null,
+       "first_detection_median_s": null,
+       "first_detection_max_s": null
+      },
+      "beyond 400 m": {
+       "vehicles": 0,
+       "TP": 0,
+       "FN": 0,
+       "FP": 223,
+       "frames": 306,
+       "detection_rate": null,
+       "precision": 0.0,
+       "false_alarms_per_min": 43.72549019607843,
+       "ap50": 0.0,
+       "tracks": 0,
+       "tracks_never_detected": 0,
+       "first_detection_mean_s": null,
+       "first_detection_median_s": null,
+       "first_detection_max_s": null
+      }
+     }
+    },
+    "eval_far_roi": {
+     "what": "extra clip for 200-400 m, Pexels 5356780: every 10th frame (2.5 per second) of the first 15 s, centre 1920x1080 window of the 4096x2160 frame",
+     "frames": 38,
+     "ms_per_frame": 69.9,
+     "ap50": 0.2654836690797255,
+     "bands": {
+      "0-200 m": {
+       "vehicles": 930,
+       "TP": 72,
+       "FN": 858,
+       "FP": 0,
+       "frames": 38,
+       "detection_rate": 0.07741935483870968,
+       "precision": 1.0,
+       "false_alarms_per_min": 0.0,
+       "ap50": 0.3229064740200024,
+       "tracks": 131,
+       "tracks_never_detected": 105,
+       "first_detection_mean_s": 1.2461538461538462,
+       "first_detection_median_s": 0.8,
+       "first_detection_max_s": 3.5999999999999996
+      },
+      "200-400 m": {
+       "vehicles": 229,
+       "TP": 0,
+       "FN": 229,
+       "FP": 4,
+       "frames": 38,
+       "detection_rate": 0.0,
+       "precision": 0.0,
+       "false_alarms_per_min": 6.315789473684211,
+       "ap50": 0.06716412185946168,
+       "tracks": 61,
+       "tracks_never_detected": 61,
+       "first_detection_mean_s": null,
+       "first_detection_median_s": null,
+       "first_detection_max_s": null
+      },
+      "beyond 400 m": {
+       "vehicles": 5,
+       "TP": 0,
+       "FN": 5,
+       "FP": 0,
+       "frames": 38,
+       "detection_rate": 0.0,
+       "precision": null,
+       "false_alarms_per_min": 0.0,
+       "ap50": 0.0,
+       "tracks": 0,
+       "tracks_never_detected": 0,
+       "first_detection_mean_s": null,
+       "first_detection_median_s": null,
+       "first_detection_max_s": null
+      }
+     }
+    }
+   }
+  }
+ ]
+}

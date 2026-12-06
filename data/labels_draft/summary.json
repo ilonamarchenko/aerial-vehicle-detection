@@ -1,0 +1,117 @@
+{
+ "thresholds": {
+  "owlv2_base": 0.2,
+  "gdino_tiny": 0.3,
+  "yolo11x": 0.25
+ },
+ "clip_rules": {
+  "train_D": {
+   "owl_only_thr": 0.3,
+   "min_area": 0.45
+  },
+  "eval_far": {
+   "shadow": [
+    "left",
+    "top"
+   ]
+  }
+ },
+ "clips": {
+  "eval": {
+   "frames": 306,
+   "image_size": [
+    2160,
+    3840
+   ],
+   "check_owl": 668,
+   "vehicle": 238,
+   "dropped_part_of_vehicle": 31
+  },
+  "eval_far": {
+   "frames": 75,
+   "image_size": [
+    4096,
+    2160
+   ],
+   "check_owl": 4138,
+   "vehicle": 5762,
+   "dropped_part_of_vehicle": 487,
+   "dropped_dino_only": 694,
+   "tightened": 862,
+   "dropped_oversize": 68,
+   "dropped_group_box": 15
+  },
+  "train_A": {
+   "frames": 39,
+   "image_size": [
+    1920,
+    1080
+   ],
+   "vehicle": 1367,
+   "check_owl": 471,
+   "dropped_part_of_vehicle": 29,
+   "dropped_dino_only": 340,
+   "dropped_oversize": 1
+  },
+  "train_B": {
+   "frames": 63,
+   "image_size": [
+    3840,
+    2160
+   ],
+   "vehicle": 724,
+   "check_owl": 313,
+   "dropped_dino_only": 591,
+   "dropped_part_of_vehicle": 25,
+   "dropped_group_box": 9
+  },
+  "train_C": {
+   "frames": 34,
+   "image_size": [
+    3840,
+    2160
+   ],
+   "vehicle": 1027,
+   "dropped_part_of_vehicle": 195,
+   "dropped_dino_only": 78,
+   "check_owl": 64,
+   "dropped_group_box": 18
+  },
+  "train_D": {
+   "frames": 49,
+   "image_size": [
+    3840,
+    2160
+   ],
+   "vehicle": 1211,
+   "dropped_undersize": 1166,
+   "dropped_low_score": 300,
+   "dropped_dino_only": 651,
+   "dropped_part_of_vehicle": 85,
+   "check_owl": 152,
+   "dropped_oversize": 1,
+   "dropped_group_box": 6
+  },
+  "eval_far_roi": {
+   "image_size": [
+    1920,
+    1080
+   ],
+   "full_size": [
+    4096,
+    2160
+   ],
+   "roi_xywh": [
+    1088,
+    540,
+    1920,
+    1080
+   ],
+   "source": "eval_far",
+   "frames": 38,
+   "check_owl": 635,
+   "vehicle": 741,
+   "ignore": 53
+  }
+ }
+}

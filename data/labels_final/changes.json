@@ -1,0 +1,195 @@
+{
+ "eval": {
+  "kept": 760,
+  "fixed": 20,
+  "removed": 108,
+  "added": 15,
+  "ignore": 18,
+  "draft": 906,
+  "final_vehicles": 795,
+  "frames_checked": 306,
+  "frames_total": 306,
+  "twin_boxes_removed": 0,
+  "detail": {
+   "check_owl->fixed": 19,
+   "check_owl->ignore": 5,
+   "check_owl->kept": 542,
+   "check_owl->removed": 102,
+   "none->added": 15,
+   "vehicle->fixed": 1,
+   "vehicle->ignore": 13,
+   "vehicle->kept": 218,
+   "vehicle->removed": 6
+  }
+ },
+ "eval_far_roi": {
+  "kept": 1092,
+  "fixed": 66,
+  "removed": 180,
+  "added": 6,
+  "ignore": 95,
+  "draft": 1429,
+  "final_vehicles": 1164,
+  "frames_checked": 38,
+  "frames_total": 38,
+  "twin_boxes_removed": 16,
+  "detail": {
+   "check_owl->fixed": 45,
+   "check_owl->ignore": 27,
+   "check_owl->kept": 449,
+   "check_owl->removed": 114,
+   "ignore->ignore": 50,
+   "ignore->removed": 3,
+   "none->added": 6,
+   "none->ignore": 4,
+   "vehicle->fixed": 21,
+   "vehicle->ignore": 14,
+   "vehicle->kept": 643,
+   "vehicle->removed": 63
+  }
+ },
+ "train_A": {
+  "kept": 1449,
+  "fixed": 20,
+  "removed": 367,
+  "added": 83,
+  "ignore": 3,
+  "draft": 1838,
+  "final_vehicles": 1552,
+  "frames_checked": 39,
+  "frames_total": 39,
+  "twin_boxes_removed": 0,
+  "detail": {
+   "check_owl->fixed": 9,
+   "check_owl->ignore": 1,
+   "check_owl->kept": 257,
+   "check_owl->removed": 204,
+   "none->added": 83,
+   "none->ignore": 1,
+   "vehicle->fixed": 11,
+   "vehicle->ignore": 1,
+   "vehicle->kept": 1192,
+   "vehicle->removed": 163
+  },
+  "audit": {
+   "frames": 3,
+   "green_boxes": 94,
+   "green_changed": 14,
+   "green_removed": 13,
+   "green_fixed": 1,
+   "vehicles_final": 101,
+   "vehicles_added": 3
+  },
+  "other_frames": {
+   "green_boxes": 1273,
+   "green_changed": 161
+  }
+ },
+ "train_B": {
+  "kept": 767,
+  "fixed": 38,
+  "removed": 215,
+  "added": 19,
+  "ignore": 17,
+  "draft": 1037,
+  "final_vehicles": 824,
+  "frames_checked": 63,
+  "frames_total": 63,
+  "twin_boxes_removed": 0,
+  "detail": {
+   "check_owl->fixed": 17,
+   "check_owl->ignore": 7,
+   "check_owl->kept": 134,
+   "check_owl->removed": 155,
+   "none->added": 19,
+   "vehicle->fixed": 21,
+   "vehicle->ignore": 10,
+   "vehicle->kept": 633,
+   "vehicle->removed": 60
+  },
+  "audit": {
+   "frames": 3,
+   "green_boxes": 53,
+   "green_changed": 16,
+   "green_removed": 5,
+   "green_fixed": 3,
+   "vehicles_final": 46,
+   "vehicles_added": 2
+  },
+  "other_frames": {
+   "green_boxes": 671,
+   "green_changed": 75
+  }
+ },
+ "train_C": {
+  "kept": 741,
+  "fixed": 108,
+  "removed": 241,
+  "added": 10,
+  "ignore": 1,
+  "draft": 1091,
+  "final_vehicles": 859,
+  "frames_checked": 34,
+  "frames_total": 34,
+  "twin_boxes_removed": 0,
+  "detail": {
+   "check_owl->fixed": 4,
+   "check_owl->kept": 9,
+   "check_owl->removed": 51,
+   "none->added": 10,
+   "vehicle->fixed": 104,
+   "vehicle->ignore": 1,
+   "vehicle->kept": 732,
+   "vehicle->removed": 190
+  },
+  "audit": {
+   "frames": 3,
+   "green_boxes": 108,
+   "green_changed": 34,
+   "green_removed": 22,
+   "green_fixed": 12,
+   "vehicles_final": 89,
+   "vehicles_added": 1
+  },
+  "other_frames": {
+   "green_boxes": 919,
+   "green_changed": 261
+  }
+ },
+ "train_D": {
+  "kept": 1165,
+  "fixed": 14,
+  "removed": 182,
+  "added": 29,
+  "ignore": 2,
+  "draft": 1363,
+  "final_vehicles": 1208,
+  "frames_checked": 49,
+  "frames_total": 49,
+  "twin_boxes_removed": 0,
+  "detail": {
+   "check_owl->fixed": 3,
+   "check_owl->ignore": 1,
+   "check_owl->kept": 103,
+   "check_owl->removed": 45,
+   "none->added": 29,
+   "vehicle->fixed": 11,
+   "vehicle->ignore": 1,
+   "vehicle->kept": 1062,
+   "vehicle->removed": 137
+  },
+  "audit": {
+   "frames": 3,
+   "green_boxes": 91,
+   "green_changed": 17,
+   "green_removed": 14,
+   "green_fixed": 3,
+   "vehicles_final": 93,
+   "vehicles_added": 2
+  },
+  "other_frames": {
+   "green_boxes": 1120,
+   "green_changed": 132
+  }
+ }
+}

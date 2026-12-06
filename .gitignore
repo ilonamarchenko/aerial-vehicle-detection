@@ -1,0 +1,14 @@
+# videos, frames, raw model output and local tooling are not committed
+data/*
+!data/labels_draft/
+!data/labels_final/
+weights/*
+!weights/yolo11-p34.pt
+build/
+runs/
+.venv/
+.venv-ls/
+__pycache__/
+*.pyc
+.DS_Store
+*.pdf

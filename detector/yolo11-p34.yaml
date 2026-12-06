@@ -1,0 +1,39 @@
+# YOLO11 cut down to fit under 500k parameters (YOLO11n: 2.59M with one class).
+#
+# What changed against yolo11.yaml:
+#   1. No stride-32 stage. The backbone stops at P4/16 and the head predicts on P3/8 and
+#      P4/16 only. The P5 stage held over half of YOLO11n's weights and is built for objects
+#      that fill the image; vehicles seen from a drone do not.
+#   2. Width 0.1875 instead of 0.25 (channels 16-24-48-96 instead of 16-32-64-128-256).
+#   3. reg_max 8 instead of 16: the box branch of the head is half as wide (32 channels).
+#   4. C2PSA attention block removed, one class.
+# 363,742 parameters, 2.4 GFLOPs at 640x640.
+
+nc: 1
+reg_max: 8
+scale: t
+scales:
+  # [depth, width, max_channels]
+  t: [0.50, 0.1875, 1024]
+
+backbone:
+  # [from, repeats, module, args]
+  - [-1, 1, Conv, [64, 3, 2]] # 0-P1/2
+  - [-1, 1, Conv, [128, 3, 2]] # 1-P2/4
+  - [-1, 2, C3k2, [256, False, 0.25]]
+  - [-1, 1, Conv, [256, 3, 2]] # 3-P3/8
+  - [-1, 2, C3k2, [512, False, 0.25]]
+  - [-1, 1, Conv, [512, 3, 2]] # 5-P4/16
+  - [-1, 2, C3k2, [512, True]]
+  - [-1, 1, SPPF, [512, 5]] # 7
+
+head:
+  - [-1, 1, nn.Upsample, [None, 2, "nearest"]]
+  - [[-1, 4], 1, Concat, [1]] # cat backbone P3
+  - [-1, 2, C3k2, [256, False]] # 10 (P3/8)
+
+  - [-1, 1, Conv, [256, 3, 2]]
+  - [[-1, 7], 1, Concat, [1]] # cat backbone P4
+  - [-1, 2, C3k2, [512, False]] # 13 (P4/16)
+
+  - [[10, 13], 1, Detect, [nc]] # Detect(P3, P4)
